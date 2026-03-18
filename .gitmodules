@@ -1,0 +1,3 @@
+[submodule "DeepSWE_RL/rllm/verl"]
+	path = DeepSWE_RL/rllm/verl
+	url = https://github.com/agentica-project/verl.git
